@@ -7,11 +7,20 @@
     <link rel="stylesheet" href="estilo.css">
     <link rel="stylesheet" href="media.css">
 </head>
-<body>
+<body onresize="mudou()">
     <header> <h1>Calculo da media</h1></header>
+
    
-     <main>
-    <form action="#" method="get" autocomplete="on">
+   
+    <main>
+        <p class="p1">Cadeiras:</p>
+        <p>
+        <button class="c1" onclick="formp()">
+        Programacao 1
+        </button>
+        </p>
+        <div id="form1">
+        <form action="#" method="get" autocomplete="on">
         <label for="inot1">Teste 1:</label>
         <input type="number" name="not1" id="inot1" min="0" max="20" step="0.1" required>
 
@@ -21,7 +30,7 @@
         <label for="itra">Trabalho:</label>
         <input type="number" name="tra" id="itra" min="0" max="20" step="0.1" required>
         <p>
-        <input type="button" value="Calcular" onclick="calcular()">
+        <input type="button" value="Calcular" onclick="calcular1()">
         </p>
 
     </form>
@@ -37,6 +46,86 @@
     <div id="ta">
 
     </div>
+
+    </div>
+
+     
+    <p>
+        <button class="c2" onclick="forms()">
+            Matematica 1
+        </button>
+    </p>
+        <div id="form2">
+        <form action="#" method="get" autocomplete="on">
+        <label for="inota1">Teste 1:</label>
+        <input type="number" name="nota1" id="inota1" min="0" max="20" step="0.1" required>
+
+        <label for="inota2">Teste 2:</label>
+        <input type="number" name="nota2" id="inota2" min="0" max="20" step="0.1" required>
+
+        <label for="itrab">Trabalho:</label>
+        <input type="number" name="trab" id="itrab" min="0" max="20" step="0.1" required>
+        <p>
+        <input type="button" value="Calcular" onclick="calcular2()">
+        </p>
+
+    </form>
+
+     <div id="resultado2">
+        Media:
+
+    </div>
+    <div id="ve2">
+
+    </div>
+
+    <div id="ta2">
+
+    </div>
+
+    </div>
+
+
+        
+
+
+          
+        <p>
+        <button class="c3" onclick="formt()">
+            Etica e deontologia
+        </button>
+        </p>
+        <div id="form3">
+        <form action="#" method="get" autocomplete="on">
+        <label for="inotas1">Teste 1:</label>
+        <input type="number" name="notas1" id="inotas1" min="0" max="20" step="0.1" required>
+
+        <label for="inotas2">Teste 2:</label>
+        <input type="number" name="notas2" id="inotas2" min="0" max="20" step="0.1" required>
+
+        <label for="itraba">Trabalho:</label>
+        <input type="number" name="traba" id="itraba" min="0" max="20" step="0.1" required>
+        <p>
+        <input type="button" value="Calcular" onclick="calcular3()">
+        </p>
+
+    </form>
+
+     <div id="resultado3">
+        Media:
+
+    </div>
+    <div id="ve3">
+
+    </div>
+
+    <div id="ta3">
+
+    </div>
+
+    </div>
+
+
    </main>
      <script src="jav.js"></script>
 
